@@ -18,6 +18,10 @@ I'm building a public portfolio of practical, documented and reusable tools, wit
 
 I value clear documentation, reproducible examples, automated tests and meaningful contributions.
 
+## Open-source projects
+
+- [Brasil Data SDK](https://github.com/Forlevize/brasil-data-sdk) — an early-stage Python SDK for Brazilian public data, starting with IBGE and Banco Central.
+
 ## Let's connect
 
 - GitHub: [@Forlevize](https://github.com/Forlevize)
